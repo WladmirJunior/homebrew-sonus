@@ -5,7 +5,7 @@ cask "sonus" do
   url "https://github.com/WladmirJunior/sonus-releases/releases/download/v#{version}/Sonus.zip"
   name "Sonus"
   desc "Native voice dictation and narration"
-  homepage "https://github.com/WladmirJunior/sonus-releases"
+  homepage "https://sonus.eosor.com/"
 
   depends_on macos: :tahoe
 
