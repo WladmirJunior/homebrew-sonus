@@ -1,8 +1,8 @@
 cask "sonus" do
   version "1.1.0"
-  sha256 "b374712a9f406bd9ae4deddfebc607a3d60a6541ccde23ae62adde6384ae3165"
+  sha256 "e2d0c81028c72445adccf036a07df28f45fc6002b41dea5114561ed0016df931"
 
-  url "https://github.com/WladmirJunior/sonus-releases/releases/download/v#{version}/Sonus.zip"
+  url "https://github.com/WladmirJunior/sonus-releases/releases/download/v#{version}/Sonus.dmg"
   name "Sonus"
   desc "Native voice dictation and narration"
   homepage "https://sonus.eosor.com/"

@@ -1,5 +1,9 @@
 # Sonus Homebrew tap
 
-The official Eosor tap for Sonus on macOS. Installation instructions will be enabled when the first signed and notarized installer is published and the cask is verified.
+The official Eosor tap for Sonus on macOS. Install the Developer ID signed and notarized Sonus app on macOS 26 or later:
+
+```sh
+brew install --cask WladmirJunior/sonus/sonus
+```
 
 Binary release repository: [sonus-releases](https://github.com/WladmirJunior/sonus-releases).
