@@ -1,6 +1,6 @@
 cask "sonus" do
-  version "1.1.0"
-  sha256 "e2d0c81028c72445adccf036a07df28f45fc6002b41dea5114561ed0016df931"
+  version "1.2.0"
+  sha256 "44d0d8d018a8eff7801292ccf9a0bdc25914c22f8de0cda6b2b04590918139b5"
 
   url "https://github.com/WladmirJunior/sonus-releases/releases/download/v#{version}/Sonus.dmg"
   name "Sonus"
