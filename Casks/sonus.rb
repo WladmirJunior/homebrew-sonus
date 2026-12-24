@@ -1,6 +1,6 @@
 cask "sonus" do
-  version "1.2.1"
-  sha256 "9c90603b3cba45acbcde4573e8439fa4d6623200190655343026ac197db2c59f"
+  version "1.3.0"
+  sha256 "1c191f12ecfc3bfa8c8a8fe144cb9da480242230a0970ef2a9b731713e07e561"
 
   url "https://github.com/WladmirJunior/sonus-releases/releases/download/v#{version}/Sonus.dmg"
   name "Sonus"
@@ -11,7 +11,7 @@ cask "sonus" do
 
   app "Sonus.app"
 
-  uninstall quit: "com.eosor.sonus.mac"
+  uninstall quit: "com.eosor.sonus"
 
   caveats <<~EOS
     Grant Sonus microphone, input monitoring and text insertion permissions
